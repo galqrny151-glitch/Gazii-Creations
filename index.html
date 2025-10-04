@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>غازي — صفحتي الشخصية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- LEFT: بطاقة الملف الشخصي -->
+    <aside class="card profile">
+      <div class="avatar">غ</div>
+      <h1 id="name">غازي</h1>
+      <div class="role" id="role">أديب | كاتب | شاعر | مثقف | مهن أخرى</div>
+
+      <p class="bio" id="bio">
+        أهلاً بك في عالمي. أكتب الروايات والقصائد والنصوص الأدبية، وأسعى دائمًا لتقديم محتوى مُلهم وغني بالمعرفة والثقافة.
+      </p>
+
+      <div class="actions">
+        <button class="btn" onclick="scrollToWorks()">أعمالي</button>
+        <button class="btn alt" id="downloadResume">تحميل التعريف (PDF)</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="meta" id="website">موقع: عالم الحكايا</div>
+      <div class="meta" id="status">الحالة: متاح للتعاون • مشاريع جديدة</div>
+
+      <div class="divider"></div>
+
+      <div style="display:flex;justify-content:center;margin-top:10px;gap:10px;align-items:center">
+        <div class="toggle">
+          <label style="font-size:13px;color:var(--muted)">وضع ضوء</label>
+          <input type="checkbox" id="modeSwitch" style="width:40px;height:20px;cursor:pointer">
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT: التفاصيل -->
+    <main>
+      <section class="card section">
+        <div class="heading-row">
+          <div>
+            <div class="title">رسالتي وأسلوب الكتابة</div>
+            <div class="subtitle">الكلمة ليست مجرد حبر — إنها نبض وفكرة وبصمة.</div>
+          </div>
+          <div class="pill">أدب • رواية • شعر • ثقافة</div>
+        </div>
+
+        <div class="list">
+          <div class="item">
+            <h4>رسالتي</h4>
+            <p id="message">
+              أؤمن أن الكتابة أداة للتغيير والتأمل والإلهام، وأهدف من خلالها إلى إثراء العقل والوجدان للقارئ.
+            </p>
+          </div>
+
+          <div class="item">
+            <h4>ماذا أقدّم هنا</h4>
+            <p id="offer">
+              روايات، مجموعات شعرية، نصوص قصيرة، ومحتوى ثقافي. أقدّم أيضًا خبرتي ومساعدة الآخرين في مجالات الأدب والمعرفة والإبداع.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="card section projects">
+        <div class="heading-row">
+          <div>
+            <div class="title">مشاريعي الحالية</div>
+            <div class="subtitle">أعمال قيد النشر والتطوير</div>
+          </div>
+          <div class="pill">قادم قريبًا</div>
+        </div>
+
+        <div class="timeline" id="projectsTimeline">
+          <div class="tl-item">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <strong>رواية: "العقل المتشظي"</strong>
+              <span class="meta">قيد التحرير</span>
+            </div>
+            <div class="meta">رواية نفسية مليئة بالصراعات الداخلية والتحليل النفسي</div>
+          </div>
+
+          <div class="tl-item">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <strong>كتاب الشعر:  "على قوافل الرحلات "</strong>
+              <span class="meta">قيد التجهيز</span>
+            </div>
+            <div class="meta">مجموعة شعرية تحمل الحب، الشوق، وتأملات الحياة بأسلوب معاصر</div>
+          </div>
+
+          <div class="tl-item">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <strong>منصة وفريق الفلكيين</strong>
+              <span class="meta">تطوير مستمر</span>
+            </div>
+            <div class="meta">أعمل على إنشاء سيرفر ومنصة لمهتمين بعلم الفلك ومشاركة المعرفة الفلكية</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section">
+        <div class="heading-row">
+          <div>
+            <div class="title">خدمة وتعاون</div>
+            <div class="subtitle">مساعدة وتقديم الدعم للآخرين</div>
+          </div>
+          <div class="pill">جاهز للعمل</div>
+        </div>
+
+        <div class="list">
+          <div class="item">
+            <h4>مساعدة الناس</h4>
+            <p>أقدّم الدعم والمساعدة لكل من يحتاج توجيهًا أو استشارة في الأدب، الثقافة، والإبداع.</p>
+          </div>
+          <div class="item">
+            <h4>التعاون معك</h4>
+            <p>يمكنني العمل معك على مشاريعك الأدبية أو الثقافية، وتحويل أفكارك إلى نصوص أو محتوى جذاب.</p>
+          </div>
+          <div class="item">
+            <h4>مهارات إضافية عني</h4>
+            <p>أديب مثقف، كاتب وشاعر، أمتلك خبرة في تنظيم المشاريع الأدبية والتواصل مع المجتمع الثقافي، وأحب إضافة لمسات إبداعية لكل عمل أشارك فيه.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card section">
+        <div class="heading-row">
+          <div>
+            <div class="title">اتصل بي</div>
+            <div class="subtitle">للتعاون أو الاستفسار</div>
+          </div>
+          <div class="pill">جاهز للعمل</div>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="mailto:example@example.com" id="contactEmail">أرسل رسالة</a>
+          <button class="btn alt" onclick="copyContact()">انسخ الإيميل</button>
+        </div>
+
+        <div class="divider"></div>
+        <div class="meta">ملاحظة: يمكنك تعديل النصوص والأقسام بسهولة لتناسب نغمتك وجمهورك.</div>
+      </section>
+
+      <div class="footer">
+        <div>© <strong>G9</strong> — كل الحقوق محفوظة</div>
+        <div class="meta">تم تصميم هذا المقطع ليُعرض كصفحة شخصية </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
